@@ -1,0 +1,15 @@
+replicaCount: 2
+
+image:
+  repository: ""
+  tag: ""
+
+service:
+  port: 80
+
+resources:
+  requests:
+    cpu: 50m
+    memory: 64Mi
+  limits:
+    memory: 128Mi
