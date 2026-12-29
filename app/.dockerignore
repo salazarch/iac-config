@@ -1,0 +1,7 @@
+Dockerfile
+.dockerignore
+requirements-dev.txt
+.env*
+.venv/
+__pycache__/
+tests/
